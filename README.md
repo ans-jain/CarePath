@@ -1,8 +1,8 @@
 Deployed website link: https://carepath-4zdx.onrender.com
 
-# CarePath — Longitudinal Health Monitoring & Explainable Risk Analysis Platform
+# CarePath — Health Monitoring & Explainable Risk Analysis Platform
 
-**CarePath** is an enterprise-grade clinical decision-support platform providing longitudinal biomarker monitoring, calibrated cardiometabolic risk stratification, TreeSHAP explainability attributions, and constrained counterfactual lifestyle recommendations.
+**CarePath** is an enterprise-grade clinical decision-support platform providing biomarker monitoring, calibrated cardiometabolic risk stratification, TreeSHAP explainability attributions, and constrained counterfactual lifestyle recommendations.
 
 > [!IMPORTANT]
 > **MANDATORY CLINICAL GUARDRAIL**: CarePath operates strictly as a decision-support risk signal and feature attribution platform. It does **NOT** diagnose medical conditions, prescribe medication, or replace a licensed medical practitioner. All risk scores and attributions are non-diagnostic decision-support aids.
