@@ -8,9 +8,9 @@ describe('PatientForm', () => {
     render(<PatientForm onSubmit={vi.fn()} isLoading={false} />);
 
     expect(screen.getByText('Patient Biomarker Assessment')).toBeInTheDocument();
-    expect(screen.getByText('1. Patient Demographics')).toBeInTheDocument();
-    expect(screen.getByText('2. Core Resting Vitals')).toBeInTheDocument();
-    expect(screen.getByText(/3. Serum Biomarkers & Lifestyle/i)).toBeInTheDocument();
+    expect(screen.getByText('1. Personal Details')).toBeInTheDocument();
+    expect(screen.getByText('2. Blood Pressure and Measurements')).toBeInTheDocument();
+    expect(screen.getByText('3. Blood Tests & Lifestyle')).toBeInTheDocument();
 
     const ageInput = screen.getByLabelText(/Age/i) as HTMLInputElement;
     expect(ageInput.value).toBe('56');

@@ -37,7 +37,7 @@ describe('RiskSummaryCard', () => {
     expect(screen.getByText('0.1425')).toBeInTheDocument();
     expect(screen.getByText(/\(14\.\d%\)/)).toBeInTheDocument();
     expect(screen.getByText('Longitudinal Robust')).toBeInTheDocument();
-    expect(screen.getByText(/Patient biomarkers reside comfortably within empirical reference cohort ranges/i)).toBeInTheDocument();
+    expect(screen.getByText(/Your results indicate a low estimated cardiometabolic risk/i)).toBeInTheDocument();
   });
 
   it('renders high risk tier with appropriate clinical badge and progress bar', () => {
@@ -46,7 +46,7 @@ describe('RiskSummaryCard', () => {
     expect(screen.getByText('High Risk')).toBeInTheDocument();
     expect(screen.getByText('0.8240')).toBeInTheDocument();
     expect(screen.getByText('(82.4%)')).toBeInTheDocument();
-    expect(screen.getByText(/High statistical probability of cardiometabolic decompensation/i)).toBeInTheDocument();
+    expect(screen.getByText(/Your results indicate a high estimated cardiometabolic risk/i)).toBeInTheDocument();
 
     const progressBar = screen.getByRole('progressbar');
     expect(progressBar).toBeInTheDocument();

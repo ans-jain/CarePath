@@ -33,7 +33,7 @@ const TIER_CONFIG: Record<
     label: 'High Risk',
     badgeClass: 'bg-rose-50 text-rose-800 border-rose-200',
     barColor: 'bg-rose-500',
-    description: 'Your results indicate a hig estimated cardiometabolic risk.',
+    description: 'Your results indicate a high estimated cardiometabolic risk.',
   },
 };
 
